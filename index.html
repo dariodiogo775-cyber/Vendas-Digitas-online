@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aprendizado Dr</title>
+
+<style>
+html{scroll-behavior:smooth;}
+
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#ffffff;
+    color:#000;
+}
+
+/* HEADER */
+header{
+    background:#0d6efd;
+    color:#fff;
+    padding:18px;
+    text-align:center;
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+/* MENU */
+.menu{
+    position:absolute;
+    right:15px;
+    top:18px;
+    font-size:22px;
+    cursor:pointer;
+}
+
+.dropdown{
+    display:none;
+    position:absolute;
+    right:15px;
+    top:55px;
+    background:#fff;
+    border-radius:10px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+    overflow:hidden;
+}
+
+.dropdown a{
+    display:block;
+    padding:14px;
+    color:#000;
+    text-decoration:none;
+}
+
+.dropdown a:hover{background:#f1f1f1;}
+
+/* SEÇÕES */
+.section{
+    margin:18px;
+    padding:18px;
+    border-radius:16px;
+    background:#f8f9fa;
+    box-shadow:0 6px 15px rgba(0,0,0,0.08);
+    position:relative;
+    animation:fadeUp .5s ease;
+}
+
+@keyframes fadeUp{
+    from{opacity:0;transform:translateY(20px);}
+    to{opacity:1;transform:translateY(0);}
+}
+
+.section h2{
+    color:#0d6efd;
+    margin-top:0;
+}
+
+/* PREÇO */
+.price{
+    position:absolute;
+    top:18px;
+    right:18px;
+    background:#0d6efd;
+    color:#fff;
+    padding:6px 12px;
+    border-radius:20px;
+    font-weight:bold;
+    font-size:14px;
+}
+
+/* BOTÕES */
+.btn{
+    display:block;
+    margin-top:14px;
+    padding:15px;
+    background:#0d6efd;
+    color:#fff;
+    text-align:center;
+    border-radius:12px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.2s;
+}
+
+.btn:hover{
+    transform:scale(1.03);
+    box-shadow:0 6px 15px rgba(13,110,253,.35);
+}
+
+/* FOOTER */
+.footer{
+    text-align:center;
+    padding:30px;
+    color:#666;
+    font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>Aprendizado Dr</h2>
+<div class="menu" onclick="toggleMenu()">⋮</div>
+
+<div class="dropdown" id="menu">
+<a href="https://wa.me/258861987844">Mais opções</a>
+<a href="https://wa.me/258861987844?text=Ol%C3%A1%20quero%20comprar%20os%20servi%C3%A7os%20%F0%9F%AB%82">
+Comprar serviços
+</a>
+</div>
+</header>
+
+<!-- OPÇÃO 1 -->
+<div class="section">
+<div class="price">280 MT</div>
+<h2>Aluguel de Bots & Marketing</h2>
+
+<p><b>Descrição:</b><br>
+Serviço profissional focado em negócios digitais, automação e divulgação automática para aumentar vendas.
+</p>
+
+<p><b>Propriedades:</b><br>
+• Hospedagem de bots 24h<br>
+• Bots para WhatsApp (menu, resposta automática)<br>
+• Divulgação automática em grupos<br>
+• Suporte técnico<br>
+• Ideal para negócios online
+</p>
+
+<a class="btn" href="https://wa.me/258861987844?text=Ol%C3%A1%20quero%20comprar%20os%20servi%C3%A7os%20%F0%9F%AB%82">Entrar</a>
+</div>
+
+<!-- OPÇÃO 2 -->
+<div class="section">
+<div class="price">490 MT</div>
+<h2>Programação & Hacker</h2>
+
+<p><b>Descrição:</b><br>
+Aprendizado completo para quem quer dominar programação moderna e técnicas avançadas.
+</p>
+
+<p><b>Propriedades:</b><br>
+<b>Programação:</b><br>
+• Criar aplicativos Android<br>
+• Criar sites profissionais<br>
+• Criar bots<br>
+• Criar vídeos realistas com IA<br><br>
+
+<b>Hacker:</b><br>
+• Modificação de jogos<br>
+• Alterar falas de jogos<br>
+• Trocar papel de parede do app<br>
+• Alterar nome e aparência do app
+</p>
+
+<a class="btn" href="https://wa.me/258861987844?text=Ol%C3%A1%20quero%20comprar%20os%20servi%C3%A7os%20%F0%9F%AB%82">Entrar</a>
+</div>
+
+<!-- OPÇÃO 3 -->
+<div class="section">
+<div class="price">200 MT</div>
+<h2>Marketing Avançado</h2>
+
+<p><b>Descrição:</b><br>
+Curso focado em crescimento rápido, visibilidade e aumento de seguidores e clientes.
+</p>
+
+<p><b>Propriedades:</b><br>
+• Estratégias de marketing digital<br>
+• Divulgação profissional<br>
+• Marketing automático<br>
+• Crescimento orgânico<br>
+• Técnicas de vendas online
+</p>
+
+<a class="btn" href="https://wa.me/258861987844?text=Ol%C3%A1%20quero%20comprar%20os%20servi%C3%A7os%20%F0%9F%AB%82">Entrar</a>
+</div>
+
+<!-- VPN -->
+<div class="section">
+<h2>VPN & Internet Ilimitada 💙</h2>
+
+<p><b>Descrição:</b><br>
+Ferramentas para internet ilimitada e segura em Moçambique.
+</p>
+
+<a class="btn" href="https://play.google.com/store/apps/details?id=net.darktunnel.app" target="_blank">
+Dark Tunnel 📲
+</a>
+
+<a class="btn" href="https://play.google.com/store/apps/details?id=com.evozi.injector" target="_blank">
+HTTP Injector 📲
+</a>
+
+<a class="btn" href="https://play.google.com/store/apps/details?id=xyz.easypro.httpcustom" target="_blank">
+HTTP Custom 📲
+</a>
+
+<a class="btn" href="https://wa.me/258861987844?text=Ol%C3%A1%20quero%20comprar%20os%20servi%C3%A7os%20%F0%9F%AB%82">
+Comprar VPN
+</a>
+</div>
+
+<!-- GRUPOS -->
+<div class="section">
+<h2>Entrar nos Grupos WhatsApp</h2>
+<a class="btn" href="https://chat.whatsapp.com/HNKYmWJAynm3tG6a93s4t2?mode=gi_t">Grupo 1</a>
+<a class="btn" href="https://chat.whatsapp.com/EqbxmQ2YvF07WpJb1RLfFX?mode=gi_t">Grupo 2</a>
+<a class="btn" href="https://chat.whatsapp.com/DDTHyN0jJUs5GV98y11t1p">Grupo 3</a>
+</div>
+
+<div class="footer">
+Feito por <b>ADM Dario</b> © Aprendizado Dr
+</div>
+
+<script>
+function toggleMenu(){
+    const menu=document.getElementById("menu");
+    menu.style.display=menu.style.display==="block"?"none":"block";
+}
+</script>
+
+</body>
+</html>
